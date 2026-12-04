@@ -4,7 +4,7 @@
 
 ## 📌 Visão Geral
 
-Este projeto exemplifica a construção de um pipeline ETL (Extração, Transformação e Carregamento) utilizando Python, integrando Inteligência Artificial generativa para a criação automatizada de mensagens personalizadas. O foco está em demonstrar:
+Este exercício em Python lê um CSV, prepara prompts personalizados, simula as respostas de um modelo de linguagem e grava as mensagens em outro CSV. Todo o fluxo roda localmente com dados sintéticos.
 
 - **Boas práticas de Engenharia de Dados:** modularização do código, validação de dados e tratamento de erros.  
 - **Integração com IA generativa:** estruturação de prompts e simulação de respostas, com possibilidade de integração futura a APIs como OpenAI GPT.  
@@ -87,8 +87,8 @@ pytest
 
 ## 🔄 Integração Contínua (CI)
 
-Este projeto inclui um workflow GitHub Actions que executa os testes automaticamente a cada push ou pull request na branch `main`.
+A cada push ou pull request para `main`, o GitHub Actions instala as dependências, executa `pytest` e processa o CSV de demonstração com `python -m src.main`.
 
 ## Privacidade e escopo
 
-Exercício de ETL com resposta de IA simulada; não há integração externa ativa. Os CSVs de demonstração devem conter somente valores sintéticos. Não envie dados bancários, números de conta/cartão ou identificadores pessoais a serviços externos; faça revisão de minimização de dados antes de qualquer integração. A classificação de licença no metadado não substitui a confirmação dos direitos e um arquivo de licença aplicável. Este projeto permanece fora dos destaques profissionais principais.
+Use dados sintéticos nos CSVs de demonstração. Uma futura integração com um provedor de IA exige avaliar quais campos podem sair do ambiente local. O `pyproject.toml` declara um classificador MIT. A licença de distribuição ainda precisa de confirmação e de um arquivo correspondente.
