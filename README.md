@@ -88,3 +88,7 @@ pytest
 ## 🔄 Integração Contínua (CI)
 
 Este projeto inclui um workflow GitHub Actions que executa os testes automaticamente a cada push ou pull request na branch `main`.
+
+## Privacidade e escopo
+
+Exercício de ETL com resposta de IA simulada; não há integração externa ativa. Os CSVs de demonstração devem conter somente valores sintéticos. Não envie dados bancários, números de conta/cartão ou identificadores pessoais a serviços externos; faça revisão de minimização de dados antes de qualquer integração. A classificação de licença no metadado não substitui a confirmação dos direitos e um arquivo de licença aplicável. Este projeto permanece fora dos destaques profissionais principais.

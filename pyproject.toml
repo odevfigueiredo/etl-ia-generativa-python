@@ -9,7 +9,7 @@ description = "Pipeline ETL com IA Generativa em Python"
 readme = "README.md"
 requires-python = ">=3.9"
 authors = [
-  { name = "Seu Nome", email = "seu-email@exemplo.com" }
+  { name = "Jonatha Figueiredo" }
 ]
 classifiers = [
   "Programming Language :: Python :: 3",
@@ -30,3 +30,7 @@ dev = [
 pythonpath = ["src"]
 testpaths = ["tests"]
 addopts = "-q"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+namespaces = true

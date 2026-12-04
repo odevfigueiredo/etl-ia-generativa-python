@@ -1,7 +1,7 @@
 import logging
-from extract import extrair_dados
-from transform import transformar_dados
-from load import carregar_dados
+from .extract import extrair_dados
+from .transform import transformar_dados
+from .load import carregar_dados
 
 logging.basicConfig(
     level=logging.INFO,
