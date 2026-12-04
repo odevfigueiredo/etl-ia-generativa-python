@@ -14,3 +14,9 @@ def test_validar_dataframe_colunas_faltando():
     df = pd.DataFrame({"nome": ["Ana"]})
     with pytest.raises(ValueError):
         validar_dataframe(df)
+
+
+def test_validar_dataframe_rejeita_nulo():
+    df = pd.DataFrame({"nome": [None], "conta": ["DEMO-001"], "cartao": ["****"]})
+    with pytest.raises(ValueError):
+        validar_dataframe(df)
